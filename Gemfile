@@ -34,5 +34,5 @@ group :test, :development do
   gem 'rack-test', '~> 2.3'
   gem 'rubocop', require: false
   gem 'solargraph', require: false
-  gem 'test-unit', '~> 3.7', require: false
+  gem 'test-unit', '~> 3.8', require: false
 end
